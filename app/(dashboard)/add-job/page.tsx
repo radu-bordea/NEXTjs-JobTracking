@@ -1,11 +1,13 @@
-import React from 'react'
 
-function AddJobPage() {
+
+const AddJobPage = () => {
   return (
-    <div className='text-4xl'>
-      Add Job Page
+    <div>
+      Add Job
     </div>
   )
 }
 
 export default AddJobPage
+
+
