@@ -8,7 +8,9 @@ type NavLink = {
 
 
 const links: NavLink[] = [
-    {href: "/add-job", label: "Add Job", icon: <Layers />},
-    {href: "/jobs", label: "Jobs", icon: <AppWindow />},
-    {href: "/stats", label: "Stats", icon: <AreaChart />},   
+    {href: "/add-job", label: "add job", icon: <Layers />},
+    {href: "/jobs", label: "jobs", icon: <AppWindow />},
+    {href: "/stats", label: "stats", icon: <AreaChart />},   
 ]
+
+export default links;
