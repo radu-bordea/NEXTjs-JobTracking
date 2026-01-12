@@ -12,11 +12,13 @@ import { Button } from "./ui/button";
 function Navbar() {
   return (
     <nav className="bg-muted flex items-center justify-between px-4 py-4 sm:px-16 lg:px-24">
-      <LinksDropdown />
+      <div>
+        <LinksDropdown />
+      </div>
 
       <div className="flex items-center gap-x-4">
         <ThemeToggle />
-        <div>
+        <div className="flex items-center gap-x-4">
           <SignedOut>
             <Button asChild variant="link" className="text-neutral-400">
               <SignInButton />
@@ -33,6 +35,5 @@ function Navbar() {
     </nav>
   );
 }
-
 
 export default Navbar;
